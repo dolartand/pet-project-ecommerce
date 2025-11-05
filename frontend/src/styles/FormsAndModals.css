@@ -35,10 +35,10 @@
     opacity: 0;
     width: 20%;
 }
-.page-content.closing{
+.page-content.closing, .filter-container.closing {
     transform: translateY(-2em);
 }
-.page-content.open {
+.page-content.open, .filter-container.open {
     transform: translateY(0);
     transition: transform 0.3s ease;
     overflow-y: auto;
@@ -124,6 +124,7 @@ input{
     border-radius: 0.7em;
     transition: background-color 0.2s ease-in-out;
     cursor: pointer;
+    position: relative;
 }
 .checkbox-label input[type="checkbox"]:checked {
     background-color: #176876;
